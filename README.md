@@ -92,19 +92,6 @@ Amazon Robotics Science Summit\
 Work performed during internship at Amazon
 
 
-### Teaching
-
-STAT 266A: Data Visualization and Statistical Programming in R
-
-STAT 132:  Classical and Bayesian Inference
-
-STAT 131: Introduction to Probability Theory
-
-STAT 80A: Gambling and Gaming
-
-STAT 280B: Seminars in Statistics
-
-
 ### Industry Research Experience
 
 **Cisco**\
