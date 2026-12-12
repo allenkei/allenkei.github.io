@@ -61,6 +61,11 @@ The IEEE International Conference on Computer Vision (ICCV) 2021 (Oral)\
 
 **Preprints**
 
+1. Hierarchical Calibration via Graph Regularization\
+**Yik Lun Kei**\*, J. Harmse\*, M. Tylutki\*, Y. Gao, B. Wang, Z. Feng, R. Jayan, V. Arjunan, A. Sharma, P. Krishnaiah, A. Rahim\
+Under Review\
+[PDF](https://arxiv.org/pdf/2612.17083v1)
+
 1. Latent Space Graph-fused LASSO for Clustering in Attributed Graphs\
 **Yik Lun Kei**, O.H. Madrid Padilla, R. Killick, J. Wilson, X. Chen, R. Lund\
 Under Review\
